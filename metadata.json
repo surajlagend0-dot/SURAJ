@@ -1,0 +1,6 @@
+{
+  "name": "Crosshair AR",
+  "description": "Real-life multiplayer augmented reality camera shooting game with optical target lock, beacon colors, and live rooms.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
